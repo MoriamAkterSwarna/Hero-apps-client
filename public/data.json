@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "মধুমিতা কিচেন",
+    "logo": "https://via.placeholder.com/150?text=Madhumita+Kitchen",
+    "location": "House 12, Road 7, Dhanmondi, Dhaka",
+    "size": "Medium (approx. 60 seats)",
+    "type": "Bangladeshi Restaurant",
+    "area": "Dhanmondi",
+    "description": "মধুমিতা কিচেন ধানমন্ডির অন্যতম জনপ্রিয় ঘরোয়া খাবারের রেস্টুরেন্ট। এখানে ভাত, ডাল, মাছ, মাংস থেকে শুরু করে বিভিন্ন রকম ভর্তা পর্যন্ত সবকিছুই ঘরের মতো স্বাদে পরিবেশন করা হয়। পরিবেশ শান্ত এবং পরিবার নিয়ে খাওয়ার জন্য আদর্শ। প্রতিদিনের লাঞ্চ বা ডিনারের জন্য এখানে আসা মানুষরা বিশেষভাবে প্রশংসা করেন তাদের তাজা উপকরণ এবং স্বাদে ভরপুর খাবারের জন্য।"
+  },
+  {
+    "id": 2,
+    "name": "Spice Alley",
+    "logo": "https://via.placeholder.com/150?text=Spice+Alley",
+    "location": "Shop 5, Bashundhara City Complex, Panthapath, Dhaka",
+    "size": "Large (approx. 120 seats)",
+    "type": "Pan-Asian (Chinese/Thai/Indian)",
+    "area": "Panthapath",
+    "description": "Spice Alley একটি আধুনিক প্যান-এশিয়ান রেস্টুরেন্ট যেখানে ভারতীয়, থাই এবং চাইনিজ খাবারের অনন্য সমন্বয় পাওয়া যায়। রেস্টুরেন্টের ইন্টেরিয়র আধুনিক এবং আরামদায়ক, যা ফ্রেন্ডস গ্যাদারিং বা কর্পোরেট লাঞ্চের জন্য উপযুক্ত। তাদের থাই কারি এবং মোমো বিশেষভাবে জনপ্রিয়। বড় আসন ব্যবস্থা থাকায় এখানে সহজেই পার্টি বা গ্রুপ ডাইনিংয়ের আয়োজন করা যায়।"
+  },
+  {
+    "id": 3,
+    "name": "চা আড্ডা Café",
+    "logo": "https://via.placeholder.com/150?text=Cha+Adda+Cafe",
+    "location": "Sector 3, Uttara, Dhaka",
+    "size": "Small (approx. 35 seats)",
+    "type": "Cafe",
+    "area": "Uttara",
+    "description": "চা আড্ডা Café মূলত তরুণদের জন্য আড্ডার আদর্শ স্থান। এখানে নানা স্বাদের চা, কফি, পেস্ট্রি এবং হালকা খাবারের পাশাপাশি ফ্রি ওয়াইফাই সুবিধা রয়েছে। কাঠের সাজানো ইন্টেরিয়র এবং উষ্ণ আলোয় সাজানো পরিবেশ এটিকে আড্ডার জন্য উপযুক্ত করে তুলেছে। বন্ধুদের সাথে সন্ধ্যার আড্ডা বা একা বসে কাজ করার জন্য এই ক্যাফেটি বেশ জনপ্রিয়।"
+  },
+  {
+    "id": 4,
+    "name": "Royal Grill",
+    "logo": "https://via.placeholder.com/150?text=Royal+Grill",
+    "location": "Plot 23, Gulshan Avenue, Gulshan 2, Dhaka",
+    "size": "Large (approx. 150 seats)",
+    "type": "Continental & BBQ",
+    "area": "Gulshan",
+    "description": "Royal Grill একটি প্রিমিয়াম কনটিনেন্টাল এবং বারবিকিউ রেস্টুরেন্ট, যেখানে মানসম্মত স্টেক, গ্রিলড চিকেন এবং সীফুড ডিশ পরিবেশন করা হয়। গুলশানের অভিজাত এলাকায় অবস্থিত হওয়ায় এটি পরিবার, প্রবাসী এবং কর্পোরেট ডাইনিংয়ের জন্য আদর্শ। রেস্টুরেন্টের পরিবেশ বিলাসবহুল এবং আন্তর্জাতিক মানের। তাদের ওপেন-এয়ার গ্রিল সেকশন খাবারের পাশাপাশি একটি বিশেষ অভিজ্ঞতা দেয়।"
+  },
+  {
+    "id": 5,
+    "name": "Pasta Point",
+    "logo": "https://via.placeholder.com/150?text=Pasta+Point",
+    "location": "House 44, Road 10, Banani, Dhaka",
+    "size": "Medium (approx. 70 seats)",
+    "type": "Italian Restaurant",
+    "area": "Banani",
+    "description": "Pasta Point ঢাকার অন্যতম জনপ্রিয় ইতালিয়ান রেস্টুরেন্ট। এখানে তাজা উপকরণ দিয়ে তৈরি বিভিন্ন ধরণের পাস্তা, পিৎজা এবং লাসানিয়া পাওয়া যায়। রেস্টুরেন্টের ডেকর রোমান স্টাইলে সাজানো, যা ইতালিয়ান পরিবেশের অনুভূতি দেয়। ডেট নাইট, ফ্যামিলি ডিনার বা বন্ধুদের সাথে আড্ডার জন্য এটি একটি উপযুক্ত স্থান। তাদের সিগনেচার ‘Creamy Alfredo Pasta’ এবং ‘Wood-Fired Pizza’ অনেকের প্রিয়।"
+  },
+  {
+    "id": 6,
+    "name": "ঢাকাইয়া বিরিয়ানি হাউস",
+    "logo": "https://via.placeholder.com/150?text=Dhakaiya+Biryani+House",
+    "location": "New Market, Dhaka",
+    "size": "Large (approx. 100 seats)",
+    "type": "Bangladeshi Restaurant",
+    "area": "New Market",
+    "description": "ঢাকাইয়া বিরিয়ানি হাউস পুরান ঢাকার আসল স্বাদের বিরিয়ানি পরিবেশন করে। তাদের বিশেষ আকর্ষণ কাচ্চি বিরিয়ানি ও মোরগ পোলাও, যা প্রতিদিন তাজা উপকরণ দিয়ে রান্না করা হয়। আসল ঢাকাই মশলার স্বাদ বজায় রাখতে তারা বিশেষ শেফ ব্যবহার করে। বন্ধু, পরিবার বা অফিস টিম নিয়ে খাবার উপভোগের জন্য এটি একটি চমৎকার স্থান।"
+  },
+  {
+    "id": 7,
+    "name": "The Green Leaf",
+    "logo": "https://via.placeholder.com/150?text=The+Green+Leaf",
+    "location": "House 10, Road 4, Mirpur DOHS, Dhaka",
+    "size": "Medium (approx. 80 seats)",
+    "type": "Vegetarian & Vegan",
+    "area": "Mirpur",
+    "description": "The Green Leaf হলো স্বাস্থ্য সচেতন মানুষদের জন্য একটি ভেজিটেরিয়ান ও ভেগান রেস্টুরেন্ট। এখানে সালাদ, স্মুদি, সুপ থেকে শুরু করে ভেজ-বেসড মেইন কোর্স পাওয়া যায়। পরিবেশ সবুজে ভরা ও প্রশান্তিময়, যা স্বাস্থ্যকর খাবার খাওয়ার আনন্দকে আরও বাড়িয়ে দেয়। ফিটনেস প্রেমী এবং ভেজান ফুড লাভারদের কাছে এই রেস্টুরেন্টটি বেশ জনপ্রিয়।"
+  },
+  {
+    "id": 8,
+    "name": "Burger Lab",
+    "logo": "https://via.placeholder.com/150?text=Burger+Lab",
+    "location": "Road 11, Banani, Dhaka",
+    "size": "Small (approx. 40 seats)",
+    "type": "Fast Food",
+    "area": "Banani",
+    "description": "Burger Lab তরুণদের প্রিয় ফাস্ট ফুড রেস্টুরেন্ট যেখানে নানা ধরণের গুরমে বার্গার, ফ্রাই এবং শেক পরিবেশন করা হয়। তাদের সিগনেচার 'Cheesy Blast Burger' বিশেষভাবে জনপ্রিয়। রেস্টুরেন্টের সাজসজ্জা আধুনিক ও ক্যাজুয়াল, যা ফ্রেন্ডস গ্যাদারিং বা টেকআউটের জন্য পারফেক্ট।"
+  },
+  {
+    "id": 9,
+    "name": "Ocean Breeze",
+    "logo": "https://via.placeholder.com/150?text=Ocean+Breeze",
+    "location": "Cox’s Bazar Sea Beach Road",
+    "size": "Large (approx. 200 seats)",
+    "type": "Seafood Restaurant",
+    "area": "Cox’s Bazar",
+    "description": "Ocean Breeze কক্সবাজারে অবস্থিত একটি প্রিমিয়াম সীফুড রেস্টুরেন্ট। এখানে তাজা চিংড়ি, কোরাল, লবস্টার এবং নানা ধরনের সামুদ্রিক মাছ দিয়ে তৈরি খাবার পরিবেশন করা হয়। সমুদ্রের ঢেউয়ের শব্দ ও সাগরের বাতাসের সাথে খাবার খাওয়ার অভিজ্ঞতা এটিকে আলাদা করে তোলে। পর্যটক ও সীফুড প্রেমীদের কাছে এটি অন্যতম প্রিয় জায়গা।"
+  },
+  {
+    "id": 10,
+    "name": "Sweet Treats",
+    "logo": "https://via.placeholder.com/150?text=Sweet+Treats",
+    "location": "House 8, Road 2, Mohammadpur, Dhaka",
+    "size": "Small (approx. 30 seats)",
+    "type": "Bakery & Dessert",
+    "area": "Mohammadpur",
+    "description": "Sweet Treats একটি ছোট কিন্তু জনপ্রিয় বেকারি ও ডেসার্ট ক্যাফে। এখানে ফ্রেশ কেক, কুকিজ, পেস্ট্রি এবং নানা ধরণের ডেসার্ট পাওয়া যায়। তাদের চকলেট মুড কেক এবং স্ট্রবেরি চিজকেক বিশেষভাবে প্রশংসিত। আরামদায়ক ইন্টেরিয়র এবং সুস্বাদু মিষ্টান্নের জন্য স্থানীয়দের কাছে এটি দ্রুত জনপ্রিয় হয়ে উঠেছে।"
+  },
+  {
+    "id": 11,
+    "name": "Grill Masters",
+    "logo": "https://via.placeholder.com/150?text=Grill+Masters",
+    "location": "Road 12, Sector 4, Uttara, Dhaka",
+    "size": "Medium (approx. 90 seats)",
+    "type": "Steakhouse & BBQ",
+    "area": "Uttara",
+    "description": "Grill Masters ঢাকার অন্যতম জনপ্রিয় স্টেকহাউস, যেখানে বিফ স্টেক, গ্রিলড চিকেন এবং বারবিকিউ প্ল্যাটার বিশেষ আকর্ষণ। রেস্টুরেন্টের কিচেনে ব্যবহৃত হয় আন্তর্জাতিক মানের গ্রিল টেকনিক এবং স্পেশাল সস। ডেট নাইট বা স্পেশাল ডাইনিং এক্সপেরিয়েন্সের জন্য এটি অনেকের প্রিয় পছন্দ।"
+  },
+  {
+    "id": 12,
+    "name": "Deshi Delights",
+    "logo": "https://via.placeholder.com/150?text=Deshi+Delights",
+    "location": "Station Road, Chattogram",
+    "size": "Large (approx. 150 seats)",
+    "type": "Bangladeshi Traditional",
+    "area": "Chattogram",
+    "description": "Deshi Delights চট্টগ্রামের ঐতিহ্যবাহী খাবার নিয়ে গড়ে ওঠা একটি জনপ্রিয় রেস্টুরেন্ট। এখানে মেজবানী গরুর মাংস, পাটিসাপটা, চটপটি, ফুচকা থেকে শুরু করে নানান দেশি খাবার পরিবেশন করা হয়। চট্টগ্রামের স্থানীয় স্বাদ ও আতিথেয়তা এই রেস্টুরেন্টকে বিশেষভাবে আলাদা করে তুলেছে।"
+  },
+  {
+    "id": 13,
+    "name": "Café Horizon",
+    "logo": "https://via.placeholder.com/150?text=Cafe+Horizon",
+    "location": "Level 5, Jamuna Future Park, Dhaka",
+    "size": "Large (approx. 120 seats)",
+    "type": "Cafe & Continental",
+    "area": "Bashundhara",
+    "description": "Café Horizon হলো ঢাকার একটি আধুনিক ক্যাফে যেখানে কফি, স্মুদি, স্যান্ডউইচ এবং কনটিনেন্টাল খাবার পাওয়া যায়। ক্যাফেটি মূলত তরুণ প্রজন্মের আড্ডা এবং কর্পোরেট মিটিংয়ের জন্য জনপ্রিয়। ওপেন-স্পেস ইন্টেরিয়র এবং হালকা সংগীত এর পরিবেশকে আরও প্রাণবন্ত করে তুলেছে।"
+  },
+  {
+    "id": 14,
+    "name": "Sushi World",
+    "logo": "https://via.placeholder.com/150?text=Sushi+World",
+    "location": "House 15, Road 2, Gulshan 1, Dhaka",
+    "size": "Medium (approx. 70 seats)",
+    "type": "Japanese Restaurant",
+    "area": "Gulshan",
+    "description": "Sushi World ঢাকার অন্যতম আসল জাপানি রেস্টুরেন্ট যেখানে সুশি, সাশিমি, রামেন এবং টেম্পুরা পরিবেশন করা হয়। অভিজ্ঞ জাপানি শেফের হাতে রান্না হওয়ায় খাবারের স্বাদ এবং উপস্থাপনা আন্তর্জাতিক মানের। জাপানি সংস্কৃতিপ্রেমীদের কাছে এটি একটি প্রিয় রেস্টুরেন্ট।"
+  },
+  {
+    "id": 15,
+    "name": "Food Carnival",
+    "logo": "https://via.placeholder.com/150?text=Food+Carnival",
+    "location": "City Center, Khulna",
+    "size": "Large (approx. 180 seats)",
+    "type": "Multi-Cuisine",
+    "area": "Khulna",
+    "description": "Food Carnival একটি মাল্টি-কুইজিন রেস্টুরেন্ট যেখানে দেশি, চাইনিজ, থাই এবং ইতালিয়ান খাবারের সমাহার রয়েছে। পরিবার বা বড় গ্রুপ নিয়ে আয়োজন করার জন্য এটি একেবারে পারফেক্ট। তাদের বুফে ব্যবস্থা এবং ভ্যারাইটি খাবার বিশেষভাবে জনপ্রিয়।"
+  }
+]
